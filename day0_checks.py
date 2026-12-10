@@ -183,7 +183,8 @@ async def run(session, do_amp: bool) -> None:
         for attempt in range(8):
             listing = await call(session, f"4c.{attempt + 1}", "memory_get_all", {
                 "conversation_id": tconv_id, "agent_id": "shield-curator", "datapack_id": test_id})
-            memory_id = find(listing, "memory_id", "id") if find(listing, "memory", "text") else None
+            rows = find(listing, "memories") or []
+            memory_id = rows[0].get("id") if rows and isinstance(rows[0], dict) else None
             if memory_id:
                 break
             await asyncio.sleep(10)
