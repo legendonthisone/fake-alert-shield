@@ -1,0 +1,3283 @@
+{
+  "campaigns": [
+    {
+      "base_phash": null,
+      "campaign_id": "camp_gtb_sms",
+      "channel": "sms",
+      "check_ids": [
+        "e18a02eb-c4c2-498f-a788-c143f7b03355",
+        "f0845ffb-5cc9-4b75-b00a-e2da15b7c0d6",
+        "d9746f74-2d74-48f6-b0fd-672effe79873",
+        "52132bbe-3576-4366-9479-85d6fff0dc32",
+        "9bd76eca-38bc-4fa4-add6-f7493c9bec0f"
+      ],
+      "claimed_bank": "GTBank",
+      "merchant_refs": [
+        "m_77fz",
+        "m_x9sx",
+        "m_6s85",
+        "m_uwx4",
+        "m_6s85"
+      ],
+      "replayed_reference": null,
+      "scammer": {
+        "account": "2299301014",
+        "name": "Temitope Balogun",
+        "phone": "08021182156"
+      },
+      "shared_fields": [
+        "payer_account_hash",
+        "payer_name_hash"
+      ],
+      "shops_hit": 4,
+      "title": "Forged GTBank credit SMS with no balance line"
+    },
+    {
+      "base_phash": "phash:8a65c93b16a247b5",
+      "campaign_id": "camp_opay_shot",
+      "channel": "screenshot",
+      "check_ids": [
+        "8a7fe927-37cc-4180-80aa-69b753dd6681",
+        "9e4cc8f0-f5f6-40d9-a716-2601dcda1d49",
+        "ac3fe203-a017-4051-977a-5fbd0528db8c",
+        "3fb45728-2742-44c8-b6f9-76ee406b489d",
+        "23760734-ed6b-41c6-819e-63413222b8d5"
+      ],
+      "claimed_bank": "OPay",
+      "merchant_refs": [
+        "m_tqu3",
+        "m_uwx4",
+        "m_2rh2",
+        "m_77fz",
+        "m_sqyj"
+      ],
+      "replayed_reference": null,
+      "scammer": {
+        "account": "9093209548",
+        "name": "Hauwa Salami",
+        "phone": "08087404393"
+      },
+      "shared_fields": [
+        "screenshot_phash",
+        "payer_name_hash"
+      ],
+      "shops_hit": 5,
+      "title": "Same edited OPay receipt screenshot reused across shops"
+    },
+    {
+      "base_phash": null,
+      "campaign_id": "camp_access_refund",
+      "channel": "whatsapp_text",
+      "check_ids": [
+        "8b76aa67-8986-4d5d-b8a9-bc0370b29adb",
+        "96f063de-fd76-4cdb-93ac-9db188bc18c8",
+        "45f93e1d-0ba9-47fe-8835-c4452ec7184b",
+        "39cbf28b-2871-47de-a26b-77e6f5c6e33f"
+      ],
+      "claimed_bank": "Access Bank",
+      "merchant_refs": [
+        "m_pkvd",
+        "m_jkkd",
+        "m_sqyj",
+        "m_pkvd"
+      ],
+      "replayed_reference": null,
+      "scammer": {
+        "account": "7765176520",
+        "name": "Emeka Ogundipe",
+        "phone": "08168109694"
+      },
+      "shared_fields": [
+        "payer_phone_hash"
+      ],
+      "shops_hit": 3,
+      "title": "Access Bank 'overpayment' trick: fake credit, then a refund request"
+    },
+    {
+      "base_phash": null,
+      "campaign_id": "camp_zenith_replay",
+      "channel": "sms",
+      "check_ids": [
+        "5a0d4097-ac2e-43da-8318-eff62865bcb2",
+        "d5467f48-0329-4deb-9498-98896ad37cc1",
+        "48cb6921-bfa6-4c3f-bd47-8d2d0a5a548d",
+        "e1b5b9ef-beda-40eb-85fa-926a7d333171"
+      ],
+      "claimed_bank": "Zenith Bank",
+      "merchant_refs": [
+        "m_6s85",
+        "m_sqyj",
+        "m_tqu3",
+        "m_pkvd"
+      ],
+      "replayed_reference": "000026120600002996",
+      "scammer": {
+        "account": "4992026430",
+        "name": "Sadiq Umeh",
+        "phone": "08134110804"
+      },
+      "shared_fields": [
+        "claimed_reference",
+        "payer_account_hash",
+        "payer_name_hash"
+      ],
+      "shops_hit": 4,
+      "title": "One real Zenith Bank reference replayed at several shops"
+    }
+  ],
+  "checks": {
+    "00015c88-d659-48b9-aa93-a11a95f9eb40": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_uwx4",
+      "payer_name": "Funmilayo Salami"
+    },
+    "013b5174-a640-4122-8b63-2bc96f9aed2c": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_uwx4",
+      "payer_name": "Sadiq Obi"
+    },
+    "020f5815-d9f5-41e7-8ac3-d9dfb4b4d8e9": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_acen",
+      "payer_name": "Toyin Akinola"
+    },
+    "039ed12b-4d95-450d-a647-9086a64dffa7": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_sqyj",
+      "payer_name": "Gbenga Adewale"
+    },
+    "052d2c80-3365-4251-b035-65d661131ac7": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_pkvd",
+      "payer_name": "Chukwudi Okafor"
+    },
+    "057c874e-232b-400e-8c49-be9c80a6ecff": {
+      "campaign_id": null,
+      "is_fraud": true,
+      "label": "lone_fake",
+      "merchant_ref": "m_sqyj",
+      "payer_name": "Aisha Bello"
+    },
+    "06401811-2527-4597-b636-fd931f783fd8": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_uwx4",
+      "payer_name": "Hauwa Bello"
+    },
+    "06bdec6f-ca1f-4494-930f-31a28c3bed9c": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_2rh2",
+      "payer_name": "Rukayat Abubakar"
+    },
+    "07edcfbc-673b-4e43-b71d-bb2d051d902e": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_tqu3",
+      "payer_name": "Sadiq Onyekachi"
+    },
+    "082a5451-cc2d-4f15-ad36-5e51a82fccba": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_tqu3",
+      "payer_name": "Kunle Eze"
+    },
+    "08421a8f-0136-492d-9708-142c2c2d8350": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_pkvd",
+      "payer_name": "Chukwudi Okafor"
+    },
+    "08f8b151-717c-41fc-8cb8-76eea28485f3": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_77fz",
+      "payer_name": "Segun Garba"
+    },
+    "09594f49-539c-4c1f-9ea8-644b384311ee": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_tqu3",
+      "payer_name": "Nneka Okafor"
+    },
+    "0a7720b6-173a-4156-81bb-577bedd4d0c1": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_2rh2",
+      "payer_name": "Damilola Umeh"
+    },
+    "0b57d090-f460-4896-b1ed-5a4bc5674829": {
+      "campaign_id": null,
+      "is_fraud": true,
+      "label": "lone_fake",
+      "merchant_ref": "m_77fz",
+      "payer_name": "Obinna Umeh"
+    },
+    "0d54c13c-a7b9-4116-9274-fe628aaa14f1": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_tqu3",
+      "payer_name": "Femi Akinola"
+    },
+    "0d6cebaa-6c24-4eef-8874-cddaa12f4b08": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_sqyj",
+      "payer_name": "Aisha Salami"
+    },
+    "0f4b81c3-1d67-4512-b988-f456954f9513": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_6s85",
+      "payer_name": "Uche Danjuma"
+    },
+    "0fa8b382-334e-461e-8dde-0255a2b7a1a6": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_acen",
+      "payer_name": "Gbenga Danjuma"
+    },
+    "13873fee-3fa6-46f6-8c2c-82f9f56bcc5e": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "lookalike",
+      "merchant_ref": "m_tqu3",
+      "payer_name": "Chinedu Okafor"
+    },
+    "16176c79-76a8-4a68-bc71-b98ad7241984": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_2rh2",
+      "payer_name": "Toyin Ogundipe"
+    },
+    "168442dc-b01a-4f59-8b70-919384d25d50": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_2rh2",
+      "payer_name": "Rukayat Abubakar"
+    },
+    "175edb10-fed5-48e4-ba6f-2057ec065578": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_jkkd",
+      "payer_name": "Ikenna Nwosu"
+    },
+    "18d19380-1bb5-47ff-b490-22530e44a502": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_x9sx",
+      "payer_name": "Chukwudi Ibekwe"
+    },
+    "1902a435-4c9e-40cb-ad13-4fb6ce69bcb2": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_sqyj",
+      "payer_name": "Yusuf Abubakar"
+    },
+    "1919bb69-06cc-439e-b9a9-4e7c722ad592": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_uwx4",
+      "payer_name": "Sadiq Obi"
+    },
+    "1a97e8e2-5739-443b-b458-d55e58c6a82c": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_x9sx",
+      "payer_name": "Rukayat Oyelaran"
+    },
+    "1aaf8edc-6491-402e-bad8-1fe03d87ae2f": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_sqyj",
+      "payer_name": "Kunle Lawal"
+    },
+    "1bb93b96-f79f-44ac-a4ec-9199801cf131": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_77fz",
+      "payer_name": "Folake Garba"
+    },
+    "1c484457-618b-4b2c-b659-cb799a59c9a3": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_pkvd",
+      "payer_name": "Chukwudi Okafor"
+    },
+    "1c4f6694-3a02-4dcd-a289-7b196d931893": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_acen",
+      "payer_name": "Gbenga Danjuma"
+    },
+    "1e146981-ac6c-4751-aee4-a2de42dde44e": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "lookalike",
+      "merchant_ref": "m_uwx4",
+      "payer_name": "Ebuka Bello"
+    },
+    "1f2a58b5-bcc8-43b4-9262-bdbdead8ea76": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_uwx4",
+      "payer_name": "Ebuka Obi"
+    },
+    "1f92cd2d-482f-4663-b065-ec1d4185af17": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_2rh2",
+      "payer_name": "Damilola Umeh"
+    },
+    "20c1f21f-2f12-4257-bcca-6f94920f3e01": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_acen",
+      "payer_name": "Folake Balogun"
+    },
+    "23760734-ed6b-41c6-819e-63413222b8d5": {
+      "campaign_id": "camp_opay_shot",
+      "is_fraud": true,
+      "label": "campaign",
+      "merchant_ref": "m_sqyj",
+      "payer_name": "Hauwa Salami"
+    },
+    "259a345b-ca7f-41dc-a199-89d0ac3c4404": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_uwx4",
+      "payer_name": "Chinedu Salami"
+    },
+    "27d3762d-ae5e-450b-a0bb-a6af220e15e2": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_tqu3",
+      "payer_name": "Nneka Okafor"
+    },
+    "2875af7a-d16d-4119-b63a-17f2ff145891": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_sqyj",
+      "payer_name": "Chukwudi Akinola"
+    },
+    "290847ae-0069-4666-8ab7-89df6bf7e22d": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_acen",
+      "payer_name": "Damilola Eze"
+    },
+    "2957bf38-ef54-4861-a00c-f4ba436d0f0e": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_uwx4",
+      "payer_name": "Funmilayo Salami"
+    },
+    "299fc181-8130-44b4-b635-62fa81f2c7b9": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_uwx4",
+      "payer_name": "Sadiq Obi"
+    },
+    "29d0776a-bad0-4bbd-bfc3-baf27262f0bd": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_jkkd",
+      "payer_name": "Ebuka Lawal"
+    },
+    "2a3c5924-5de1-40ad-ad72-1708002971e8": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_sqyj",
+      "payer_name": "Ibrahim Nnamdi"
+    },
+    "2b2228c1-4f18-4d82-9f6c-18157a70f3b6": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_6s85",
+      "payer_name": "Uche Danjuma"
+    },
+    "301f0bcc-edf7-423b-8ce9-2a852dc109a0": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_77fz",
+      "payer_name": "Segun Garba"
+    },
+    "339dbabc-97e5-4c2b-9fdb-432bb3ccf598": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_tqu3",
+      "payer_name": "Funmilayo Okonkwo"
+    },
+    "33c7bc85-9b03-425a-a00c-eca966069a42": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_tqu3",
+      "payer_name": "Femi Akinola"
+    },
+    "3476f67f-10a1-43dd-976e-5c37810f9c9b": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_2rh2",
+      "payer_name": "Damilola Umeh"
+    },
+    "34aa7b59-3742-421c-9fbc-a266a52aba1e": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_2rh2",
+      "payer_name": "Damilola Umeh"
+    },
+    "37eb9a1a-280e-45bb-97db-bf05201af575": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_x9sx",
+      "payer_name": "Rukayat Oyelaran"
+    },
+    "396c0d9e-da4e-4734-97de-cae27291b99f": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_jkkd",
+      "payer_name": "Nneka Danjuma"
+    },
+    "39cbf28b-2871-47de-a26b-77e6f5c6e33f": {
+      "campaign_id": "camp_access_refund",
+      "is_fraud": true,
+      "label": "campaign",
+      "merchant_ref": "m_pkvd",
+      "payer_name": "Toyin Ogunleye"
+    },
+    "3ac8fa64-04d8-4766-be96-4c1da5ae54db": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_jkkd",
+      "payer_name": "Obinna Chukwu"
+    },
+    "3b23a5ad-1593-4ef2-9ca1-f59157426a0f": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_77fz",
+      "payer_name": "Folake Garba"
+    },
+    "3c721647-bae4-49f7-9d11-0de7a1ccb3dc": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_2rh2",
+      "payer_name": "Rukayat Abubakar"
+    },
+    "3d322016-03a7-4468-829d-2216021c5400": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "lookalike",
+      "merchant_ref": "m_tqu3",
+      "payer_name": "Zainab Balogun"
+    },
+    "3d983828-74cd-49e8-967a-dce2ae47e1ce": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_uwx4",
+      "payer_name": "Adebayo Balogun"
+    },
+    "3ddf64c8-0831-44d6-8a7c-c301c16f929a": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_acen",
+      "payer_name": "Gbenga Danjuma"
+    },
+    "3e45db3b-ee3e-4d69-bb24-f652af9c0d89": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_pkvd",
+      "payer_name": "Femi Eze"
+    },
+    "3fb45728-2742-44c8-b6f9-76ee406b489d": {
+      "campaign_id": "camp_opay_shot",
+      "is_fraud": true,
+      "label": "campaign",
+      "merchant_ref": "m_77fz",
+      "payer_name": "Hauwa Salami"
+    },
+    "402db9c1-6d4e-4ef9-9d13-dc09c5f2b73c": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_6s85",
+      "payer_name": "Uche Ibekwe"
+    },
+    "4105ea8e-5d97-437b-bee6-74b9f84b5c7b": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_tqu3",
+      "payer_name": "Funmilayo Okonkwo"
+    },
+    "414ea987-9b1b-40cc-920d-07013a73e375": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_6s85",
+      "payer_name": "Obinna Ibekwe"
+    },
+    "43a3320b-3aff-46d3-a690-086a8903478a": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_6s85",
+      "payer_name": "Uche Danjuma"
+    },
+    "43ea8a25-6e77-46ea-839e-743383684f82": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_2rh2",
+      "payer_name": "Damilola Umeh"
+    },
+    "447276e7-2304-4e9d-8f91-72657137ba4e": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_pkvd",
+      "payer_name": "Chukwudi Okafor"
+    },
+    "45c2f17d-5897-43d1-bd04-70664b9081f9": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_uwx4",
+      "payer_name": "Adebayo Balogun"
+    },
+    "45dad443-b85e-4343-9463-454047692d18": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_2rh2",
+      "payer_name": "Rukayat Abubakar"
+    },
+    "45f93e1d-0ba9-47fe-8835-c4452ec7184b": {
+      "campaign_id": "camp_access_refund",
+      "is_fraud": true,
+      "label": "campaign",
+      "merchant_ref": "m_sqyj",
+      "payer_name": "Ngozi Ogunleye"
+    },
+    "461805b4-fd73-4ccc-85d1-87e6211fd4fd": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_6s85",
+      "payer_name": "Obinna Ibekwe"
+    },
+    "4687c9cf-8bd6-4b2f-af3f-9a9341781a3a": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_6s85",
+      "payer_name": "Obinna Ibekwe"
+    },
+    "4751fc42-bd73-4c96-9203-7f14cbe035ed": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_sqyj",
+      "payer_name": "Ibrahim Nnamdi"
+    },
+    "47f79d5b-9011-4d5b-8627-832cc77d730c": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_uwx4",
+      "payer_name": "Hauwa Bello"
+    },
+    "4859fe2a-8487-4842-b1be-3fa7fcb4649a": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_acen",
+      "payer_name": "Toyin Akinola"
+    },
+    "48cb6921-bfa6-4c3f-bd47-8d2d0a5a548d": {
+      "campaign_id": "camp_zenith_replay",
+      "is_fraud": true,
+      "label": "campaign",
+      "merchant_ref": "m_tqu3",
+      "payer_name": "Sadiq Umeh"
+    },
+    "4a07a956-509a-4463-976e-d9b1b0796d9c": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_uwx4",
+      "payer_name": "Ifeoma Ibekwe"
+    },
+    "4b05a54f-8b4b-4f88-b9f0-3d9d15491c76": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_acen",
+      "payer_name": "Damilola Eze"
+    },
+    "4b0ca705-7082-430c-b324-f8ba8bb25e2d": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_2rh2",
+      "payer_name": "Damilola Umeh"
+    },
+    "4ba6f9d7-7e2b-4903-bd1a-9bfdc1e496e5": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_tqu3",
+      "payer_name": "Bisola Nwosu"
+    },
+    "4bb39e4a-4940-4bd3-bde9-7a58b9ba3a8c": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_x9sx",
+      "payer_name": "Chiamaka Afolabi"
+    },
+    "4bcabdb2-35a9-4917-a7d1-13be859fae7e": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_acen",
+      "payer_name": "Damilola Eze"
+    },
+    "4bf56815-35e7-47b8-bc55-ef853c36fb1c": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_sqyj",
+      "payer_name": "Ibrahim Nnamdi"
+    },
+    "4c922f25-b593-40ef-b121-41333ab58b52": {
+      "campaign_id": null,
+      "is_fraud": true,
+      "label": "lone_fake",
+      "merchant_ref": "m_6s85",
+      "payer_name": "Musa Afolabi"
+    },
+    "4e9463c1-9908-4a5a-87d3-cda645d004cf": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "lookalike",
+      "merchant_ref": "m_77fz",
+      "payer_name": "Adebayo Akinola"
+    },
+    "4efd85fd-51d1-4022-8e27-c484218b9ae6": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_2rh2",
+      "payer_name": "Damilola Umeh"
+    },
+    "500677fd-81ac-49a1-99cf-43f3651aace1": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "lookalike",
+      "merchant_ref": "m_2rh2",
+      "payer_name": "Bisola Adewale"
+    },
+    "52132bbe-3576-4366-9479-85d6fff0dc32": {
+      "campaign_id": "camp_gtb_sms",
+      "is_fraud": true,
+      "label": "campaign",
+      "merchant_ref": "m_uwx4",
+      "payer_name": "Temitope Balogun"
+    },
+    "524fb282-4626-4aaf-8f55-3872a2ec12b3": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_x9sx",
+      "payer_name": "Rukayat Oyelaran"
+    },
+    "527be77b-308a-48d7-8ee0-ff5ce6b26efe": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_jkkd",
+      "payer_name": "Ikenna Nwosu"
+    },
+    "544356ca-656a-4d5b-bb9f-59fcfe4f0ca5": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_pkvd",
+      "payer_name": "Chukwudi Okafor"
+    },
+    "55562835-46d1-43ed-b092-f4f9f5f3510b": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "lookalike",
+      "merchant_ref": "m_x9sx",
+      "payer_name": "Sadiq Bello"
+    },
+    "560591d2-b058-4376-a4fa-999956bd78a8": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_tqu3",
+      "payer_name": "Folake Balogun"
+    },
+    "5761cf3d-7ba8-42a3-b9e4-3e34f4752c87": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_6s85",
+      "payer_name": "Yusuf Bello"
+    },
+    "593eca61-cb5c-4d47-8ab6-8f236f8a01e2": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "lookalike",
+      "merchant_ref": "m_acen",
+      "payer_name": "Ifeoma Obi"
+    },
+    "5966f584-bee8-421a-9d01-a775a7e27c58": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_2rh2",
+      "payer_name": "Rukayat Abubakar"
+    },
+    "59b3f3a0-e2d4-42ed-ac02-80bcb42a7a4e": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "lookalike",
+      "merchant_ref": "m_jkkd",
+      "payer_name": "Folake Ogundipe"
+    },
+    "5a0d4097-ac2e-43da-8318-eff62865bcb2": {
+      "campaign_id": "camp_zenith_replay",
+      "is_fraud": true,
+      "label": "campaign",
+      "merchant_ref": "m_6s85",
+      "payer_name": "Sadiq Umeh"
+    },
+    "5b1cc310-f190-4e0b-ad35-6a21bfa1341f": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_2rh2",
+      "payer_name": "Rukayat Abubakar"
+    },
+    "5cddc823-3c36-47b8-9d7f-fa86ad741cd3": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_tqu3",
+      "payer_name": "Bisola Nnamdi"
+    },
+    "5d017f08-0aa2-4739-9165-df5af37c4684": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_77fz",
+      "payer_name": "Folake Garba"
+    },
+    "5d3fd42d-0f8f-4908-ae8a-f3b1d74646f2": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_tqu3",
+      "payer_name": "Femi Akinola"
+    },
+    "5d413606-76df-48ef-b155-bc331f0de126": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_acen",
+      "payer_name": "Damilola Eze"
+    },
+    "5e6f8026-5822-464f-9d3a-cd8032c50d61": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_77fz",
+      "payer_name": "Folake Garba"
+    },
+    "5e975134-a2cd-41f8-a035-4fff71e391d2": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_pkvd",
+      "payer_name": "Gbenga Adewale"
+    },
+    "60089fdd-77b0-4d35-8a1d-e3ea0b34e5b4": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_tqu3",
+      "payer_name": "Femi Akinola"
+    },
+    "60363267-e868-43f6-8861-880f45f0b3a1": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_2rh2",
+      "payer_name": "Halima Adeyemi"
+    },
+    "606775bd-df97-4b19-9bca-de4d9ea3ba63": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_77fz",
+      "payer_name": "Folake Garba"
+    },
+    "60a34022-3b50-456f-89a4-02bd654e85bc": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_tqu3",
+      "payer_name": "Femi Akinola"
+    },
+    "617fdd16-3d4e-4a03-af12-b23699c18f0e": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_uwx4",
+      "payer_name": "Hauwa Bello"
+    },
+    "62d54541-4447-4981-91dd-8b051c42221a": {
+      "campaign_id": null,
+      "is_fraud": true,
+      "label": "lone_fake",
+      "merchant_ref": "m_sqyj",
+      "payer_name": "Segun Adewale"
+    },
+    "66ab9c36-330f-4dfb-9c40-2ff0998f43a7": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_sqyj",
+      "payer_name": "Ibrahim Nnamdi"
+    },
+    "6a6fccd8-2587-4c57-a86a-51e8f8a95491": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_sqyj",
+      "payer_name": "Sadiq Okonkwo"
+    },
+    "6b11eeb6-799b-412a-89e1-0408e13abc42": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_x9sx",
+      "payer_name": "Ngozi Akinola"
+    },
+    "6b940bf6-cd55-444c-b4b2-2d881c48c08d": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_77fz",
+      "payer_name": "Folake Garba"
+    },
+    "6bbaa191-738b-4d14-bfdb-16be17f9f188": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_pkvd",
+      "payer_name": "Chukwudi Okafor"
+    },
+    "6bbf512e-92b1-44f1-855f-dd6f05e550ae": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_x9sx",
+      "payer_name": "Bisola Eze"
+    },
+    "6ce2459f-e122-48cf-8ff4-b33bc57793dd": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_jkkd",
+      "payer_name": "Ikenna Nwosu"
+    },
+    "6d067092-8884-4337-b8f9-460aa8ab4840": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "lookalike",
+      "merchant_ref": "m_jkkd",
+      "payer_name": "Femi Bello"
+    },
+    "6ea05284-34e3-46fc-ab7d-16af14b68bad": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_acen",
+      "payer_name": "Sadiq Danjuma"
+    },
+    "6f2d82da-ee6a-4176-90a9-ddcf32af1bd1": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_tqu3",
+      "payer_name": "Sadiq Onyekachi"
+    },
+    "70508919-7368-4546-87e9-a008153a091c": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_6s85",
+      "payer_name": "Obinna Ibekwe"
+    },
+    "70dffbbc-b807-4225-aecc-8dd7dd926000": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_x9sx",
+      "payer_name": "Hauwa Obi"
+    },
+    "72374cd5-9e95-4dee-aadc-c1c04b67cdca": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_sqyj",
+      "payer_name": "Damilola Obi"
+    },
+    "7687c837-9cfb-45d6-840b-dc644f92ca00": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_x9sx",
+      "payer_name": "Ngozi Akinola"
+    },
+    "770f2cdc-47b2-4fb9-b139-be7c7d489aaa": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_x9sx",
+      "payer_name": "Rukayat Oyelaran"
+    },
+    "7826d30e-eb3a-4f45-857f-10a3190627f3": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_uwx4",
+      "payer_name": "Chukwudi Abubakar"
+    },
+    "7c80a4e9-1a91-4acf-aeb5-1dbbec29ef6b": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_acen",
+      "payer_name": "Damilola Eze"
+    },
+    "7e4bb8ca-0197-475c-af47-864b89f6ea47": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_pkvd",
+      "payer_name": "Chiamaka Ibekwe"
+    },
+    "7e93d45d-285a-4961-883c-a25f3bcd82db": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_6s85",
+      "payer_name": "Yusuf Adewale"
+    },
+    "7eac89e9-a1ea-4537-9778-a927c36f3355": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_6s85",
+      "payer_name": "Sadiq Garba"
+    },
+    "7f07ede2-86c8-4397-8a99-a707c5a96bdf": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_uwx4",
+      "payer_name": "Sadiq Obi"
+    },
+    "7f1a0e7a-1035-45bc-a2ec-23d28b793a26": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_tqu3",
+      "payer_name": "Bisola Nwosu"
+    },
+    "7fbd71da-d9f9-4f19-bb06-65baae249f6d": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_jkkd",
+      "payer_name": "Ikenna Nwosu"
+    },
+    "80109c03-0998-40b5-b431-495e799c2936": {
+      "campaign_id": null,
+      "is_fraud": true,
+      "label": "lone_fake",
+      "merchant_ref": "m_uwx4",
+      "payer_name": "Toyin Afolabi"
+    },
+    "80becd67-8ef6-48a9-b248-2b1861d2330c": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_x9sx",
+      "payer_name": "Ngozi Akinola"
+    },
+    "81838169-d468-4f03-b636-3647359ca736": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_x9sx",
+      "payer_name": "Bisola Eze"
+    },
+    "83b9d33b-51b3-4beb-a82f-7eee687b49f0": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_sqyj",
+      "payer_name": "Sadiq Okonkwo"
+    },
+    "846c5d8b-d03b-459f-9e21-3a3d144eed54": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "lookalike",
+      "merchant_ref": "m_acen",
+      "payer_name": "Amaka Ogundipe"
+    },
+    "857ee79c-87ad-4f6a-9298-b14d82ac4c38": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_x9sx",
+      "payer_name": "Hauwa Obi"
+    },
+    "85b02ed2-89a7-4859-85df-5409dc084696": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_77fz",
+      "payer_name": "Yusuf Ibekwe"
+    },
+    "8761e3d9-18cc-41ca-9454-2389420800e8": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_jkkd",
+      "payer_name": "Ikenna Nwosu"
+    },
+    "877d81e7-c7a2-4776-b8ca-bcfbeb2cfd15": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_acen",
+      "payer_name": "Damilola Eze"
+    },
+    "87bc3bea-8c8e-46ce-a630-2d996c3db7b7": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "lookalike",
+      "merchant_ref": "m_2rh2",
+      "payer_name": "Kunle Ogundipe"
+    },
+    "87d5d578-3ea6-49b1-a666-67255b7f6571": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_tqu3",
+      "payer_name": "Nneka Okafor"
+    },
+    "898b32b2-00fd-4d8a-8a0a-fff7cfed7a46": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "lookalike",
+      "merchant_ref": "m_pkvd",
+      "payer_name": "Damilola Garba"
+    },
+    "8a1e2517-7b87-49c0-b049-5dd914418129": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_6s85",
+      "payer_name": "Yusuf Bello"
+    },
+    "8a7fe927-37cc-4180-80aa-69b753dd6681": {
+      "campaign_id": "camp_opay_shot",
+      "is_fraud": true,
+      "label": "campaign",
+      "merchant_ref": "m_tqu3",
+      "payer_name": "Hauwa Salami"
+    },
+    "8ae02c27-c7b6-4e80-b558-aac49d1cb95a": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_tqu3",
+      "payer_name": "Nneka Okafor"
+    },
+    "8b76aa67-8986-4d5d-b8a9-bc0370b29adb": {
+      "campaign_id": "camp_access_refund",
+      "is_fraud": true,
+      "label": "campaign",
+      "merchant_ref": "m_pkvd",
+      "payer_name": "Toyin Ibekwe"
+    },
+    "8b96f432-9079-49bb-93cf-8c2246774c35": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_77fz",
+      "payer_name": "Ngozi Nnamdi"
+    },
+    "8c0a3993-aa60-4822-b909-c6b5318eaf40": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_uwx4",
+      "payer_name": "Ibrahim Okafor"
+    },
+    "8c0e2bc4-382e-4c6e-8e33-5d74dfebf632": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_pkvd",
+      "payer_name": "Chukwudi Okafor"
+    },
+    "8c5d7b3f-83ff-4f88-8f8a-921935d90a9f": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_x9sx",
+      "payer_name": "Rukayat Oyelaran"
+    },
+    "8cc78937-2770-425b-b3ba-9ea9c761f6c7": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_2rh2",
+      "payer_name": "Damilola Umeh"
+    },
+    "8d26641d-77d9-4733-bd71-208d78a9707c": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_uwx4",
+      "payer_name": "Adebayo Balogun"
+    },
+    "8e5d5512-b6c4-4f5e-8338-790cabd09893": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_acen",
+      "payer_name": "Damilola Akinola"
+    },
+    "90a51529-f339-4db7-9fb9-c3634ca9f9f6": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_pkvd",
+      "payer_name": "Femi Eze"
+    },
+    "90ee10e9-bb9a-4b95-94a3-c555f999f965": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_uwx4",
+      "payer_name": "Adebayo Balogun"
+    },
+    "9144e01c-11a2-4ce4-a276-00d5d11f9c99": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_6s85",
+      "payer_name": "Yusuf Bello"
+    },
+    "932ce3c4-ad4b-49a5-8c16-857922522196": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_jkkd",
+      "payer_name": "Ikenna Nwosu"
+    },
+    "93839d8e-bfd7-4cb1-bb70-d15e5ee175d7": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_x9sx",
+      "payer_name": "Chiamaka Afolabi"
+    },
+    "93b3a47a-e3ff-4db0-ba1f-2fa49e222648": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_uwx4",
+      "payer_name": "Hauwa Bello"
+    },
+    "9434c6b9-3660-4992-ad1b-15cead7b9af0": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_acen",
+      "payer_name": "Damilola Eze"
+    },
+    "94433a4f-625c-4e7c-b84e-3457b30237e4": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "lookalike",
+      "merchant_ref": "m_acen",
+      "payer_name": "Musa Nwosu"
+    },
+    "96f063de-fd76-4cdb-93ac-9db188bc18c8": {
+      "campaign_id": "camp_access_refund",
+      "is_fraud": true,
+      "label": "campaign",
+      "merchant_ref": "m_jkkd",
+      "payer_name": "Rukayat Obi"
+    },
+    "971df54c-0bdc-464f-96c7-05ecf322c156": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_tqu3",
+      "payer_name": "Sadiq Onyekachi"
+    },
+    "9744d025-67a9-4649-9f11-e552fab991de": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_sqyj",
+      "payer_name": "Chukwudi Akinola"
+    },
+    "9776b19d-4033-4d8e-956c-7a610b6cb10e": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_acen",
+      "payer_name": "Gbenga Danjuma"
+    },
+    "977c0c74-e88f-4881-a7df-49884dc69b67": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_pkvd",
+      "payer_name": "Chiamaka Ibekwe"
+    },
+    "98b1551a-aeb7-414b-b864-c44298097144": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_tqu3",
+      "payer_name": "Femi Akinola"
+    },
+    "996869f1-6651-420a-ab0e-b06870ffcfc4": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_x9sx",
+      "payer_name": "Rukayat Oyelaran"
+    },
+    "996a9a66-50ff-403a-ae2b-1cd0a3a89cfc": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_pkvd",
+      "payer_name": "Femi Eze"
+    },
+    "9a4d4e66-d984-474a-a72a-d0a29863e7d4": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "lookalike",
+      "merchant_ref": "m_2rh2",
+      "payer_name": "Hauwa Onyekachi"
+    },
+    "9bd76eca-38bc-4fa4-add6-f7493c9bec0f": {
+      "campaign_id": "camp_gtb_sms",
+      "is_fraud": true,
+      "label": "campaign",
+      "merchant_ref": "m_6s85",
+      "payer_name": "Temitope Balogun"
+    },
+    "9be7b56e-4ed3-44e2-b77e-c935212ba56a": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_acen",
+      "payer_name": "Damilola Eze"
+    },
+    "9bf51af2-f1bd-48da-8298-811c8bbcd2a2": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_tqu3",
+      "payer_name": "Femi Akinola"
+    },
+    "9c18c873-4927-4da9-8221-7a6432ad43cd": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_acen",
+      "payer_name": "Sadiq Danjuma"
+    },
+    "9c5c408e-b67f-4bb7-a6cb-6ab8a7c91426": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_tqu3",
+      "payer_name": "Femi Akinola"
+    },
+    "9cae07e7-3b37-473e-8bf7-e900e1514f68": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_uwx4",
+      "payer_name": "Chukwudi Abubakar"
+    },
+    "9d6fd7c9-3b63-4178-81aa-b04a6028ce4c": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_tqu3",
+      "payer_name": "Sadiq Onyekachi"
+    },
+    "9df2ddce-895d-4d9f-9947-b6f98f90a970": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_2rh2",
+      "payer_name": "Damilola Umeh"
+    },
+    "9e02c53f-f9c3-4882-820e-770c99ef05ad": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_6s85",
+      "payer_name": "Yusuf Bello"
+    },
+    "9e4cc8f0-f5f6-40d9-a716-2601dcda1d49": {
+      "campaign_id": "camp_opay_shot",
+      "is_fraud": true,
+      "label": "campaign",
+      "merchant_ref": "m_uwx4",
+      "payer_name": "Hauwa Salami"
+    },
+    "9ee9e9c8-30bc-4f0a-b992-a45c34e66cf2": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_jkkd",
+      "payer_name": "Chukwudi Ogundipe"
+    },
+    "a185f484-2620-4f24-8215-3ea1c3a56efb": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_sqyj",
+      "payer_name": "Chukwudi Akinola"
+    },
+    "a197b8c1-9b91-47fb-a121-16164037e1f0": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_pkvd",
+      "payer_name": "Femi Eze"
+    },
+    "a20f0f7b-43bf-4037-97fd-6b1cec4ef6dd": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_jkkd",
+      "payer_name": "Ebuka Lawal"
+    },
+    "a2c7212a-5f98-4295-83bc-8354f8184de2": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_6s85",
+      "payer_name": "Obinna Ibekwe"
+    },
+    "a3df6894-81ab-4627-a6d4-36ac4b3f5d77": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_x9sx",
+      "payer_name": "Hauwa Obi"
+    },
+    "a413c776-735a-4f82-82f7-c554ddaa74d9": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_6s85",
+      "payer_name": "Obinna Ibekwe"
+    },
+    "a667e87c-c139-48ba-b43b-4ed290971d38": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_pkvd",
+      "payer_name": "Femi Eze"
+    },
+    "a741d2e3-bf5f-43e1-a90d-1255accdb507": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_uwx4",
+      "payer_name": "Sadiq Obi"
+    },
+    "a805556c-26a2-4a1e-99e2-210981aa1aa4": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_pkvd",
+      "payer_name": "Damilola Afolabi"
+    },
+    "a9afc8b5-cdf8-4334-bf3c-c48b198c6c87": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_pkvd",
+      "payer_name": "Chiamaka Ibekwe"
+    },
+    "aa0de45f-f8d0-4f89-af7f-96b5cd5b8d94": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_uwx4",
+      "payer_name": "Hauwa Bello"
+    },
+    "aa515c5f-d8a5-43f6-873f-6099f509b6ab": {
+      "campaign_id": null,
+      "is_fraud": true,
+      "label": "lone_fake",
+      "merchant_ref": "m_x9sx",
+      "payer_name": "Rukayat Adeyemi"
+    },
+    "aba2f487-09b5-47b5-8c23-5c84b30eb671": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_sqyj",
+      "payer_name": "Ibrahim Nnamdi"
+    },
+    "ac3fe203-a017-4051-977a-5fbd0528db8c": {
+      "campaign_id": "camp_opay_shot",
+      "is_fraud": true,
+      "label": "campaign",
+      "merchant_ref": "m_2rh2",
+      "payer_name": "Hauwa Salami"
+    },
+    "adb30c7b-2eb6-4a7b-a5e2-4097c060ef46": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_uwx4",
+      "payer_name": "Sadiq Obi"
+    },
+    "aef72cf2-ab64-419a-9075-00ee2264ed60": {
+      "campaign_id": null,
+      "is_fraud": true,
+      "label": "lone_fake",
+      "merchant_ref": "m_tqu3",
+      "payer_name": "Sadiq Chukwu"
+    },
+    "af6b26a3-681e-4166-a2c0-d47648fcd47b": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_6s85",
+      "payer_name": "Yusuf Bello"
+    },
+    "b0ba81a8-545c-4d0b-8ce5-f979a9b1bea4": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_6s85",
+      "payer_name": "Uche Danjuma"
+    },
+    "b18fc814-5ca5-47d9-ae9e-ffb144c46ec2": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_sqyj",
+      "payer_name": "Ibrahim Nnamdi"
+    },
+    "b229d2ba-6e27-4655-a006-676cb8ef608d": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_acen",
+      "payer_name": "Gbenga Danjuma"
+    },
+    "b3463eb5-c07b-469e-b66b-d57754147c07": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_tqu3",
+      "payer_name": "Nneka Okafor"
+    },
+    "b38b9bcd-10d7-44b9-8a10-a6fdf71aac80": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_77fz",
+      "payer_name": "Segun Garba"
+    },
+    "b48b5219-f016-473a-88a0-941a4274015f": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_acen",
+      "payer_name": "Damilola Eze"
+    },
+    "b49b3aa3-a186-465d-af8f-669a31390ef8": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_tqu3",
+      "payer_name": "Femi Akinola"
+    },
+    "b50fccfe-1451-4730-ab5e-ec01f090713b": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_jkkd",
+      "payer_name": "Ikenna Nwosu"
+    },
+    "b5fcd8f6-6751-450a-83e3-21efaf90cf67": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_6s85",
+      "payer_name": "Musa Abubakar"
+    },
+    "b73e49cf-42fa-4952-82f3-7ac903002436": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_x9sx",
+      "payer_name": "Rukayat Oyelaran"
+    },
+    "b802bfc7-6034-4a6b-bbfd-b91842fb0f7a": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_sqyj",
+      "payer_name": "Yusuf Abubakar"
+    },
+    "b913b1e1-1074-4dc4-8ce7-9dcddcaa31ea": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_x9sx",
+      "payer_name": "Ibrahim Balogun"
+    },
+    "ba57fce5-9e1a-4cbb-b99a-a53e05245b79": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_2rh2",
+      "payer_name": "Toyin Ogundipe"
+    },
+    "ba8983e8-1ca5-42cd-97f9-ea599fcc9ffd": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_x9sx",
+      "payer_name": "Hauwa Obi"
+    },
+    "bbe60305-ebf2-44e7-9ca4-9884f3c8fbe7": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_uwx4",
+      "payer_name": "Ibrahim Chukwu"
+    },
+    "bcf2e90f-f8d1-431e-a640-183ceab2f434": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_acen",
+      "payer_name": "Gbenga Danjuma"
+    },
+    "bdb5d0f5-8b9f-4b15-b666-2084d71ab04c": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_x9sx",
+      "payer_name": "Chukwudi Ibekwe"
+    },
+    "be91011d-ccac-44e8-98f2-cfddf40ae1f6": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_x9sx",
+      "payer_name": "Hauwa Obi"
+    },
+    "bf980537-6673-4c2f-a084-2631b4aa0f3f": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_77fz",
+      "payer_name": "Folake Garba"
+    },
+    "c078d6f0-3a98-4962-9bf3-3a22f749ad73": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_x9sx",
+      "payer_name": "Hauwa Obi"
+    },
+    "c09516a3-93bd-4611-840b-6e6bc0094cc3": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_pkvd",
+      "payer_name": "Ebuka Nwosu"
+    },
+    "c18d9893-1c46-4cee-913b-e332e8181960": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_6s85",
+      "payer_name": "Obinna Ibekwe"
+    },
+    "c2bb33d6-cd4d-440a-8d51-68a22ca0a4bb": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_6s85",
+      "payer_name": "Musa Abubakar"
+    },
+    "c3a5c521-a0dc-4d03-ad48-2cca5a81843c": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_pkvd",
+      "payer_name": "Chiamaka Ibekwe"
+    },
+    "c4479900-b9f0-42ef-8a50-2b0f27b39cf7": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_6s85",
+      "payer_name": "Obinna Ibekwe"
+    },
+    "c47a50dd-a7dd-43eb-9d8c-d94a23a3c966": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_x9sx",
+      "payer_name": "Hauwa Obi"
+    },
+    "c5ac81ac-0abb-4cb6-a630-987de290811d": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_x9sx",
+      "payer_name": "Chiamaka Afolabi"
+    },
+    "c5b377cd-f0a1-4f26-92ff-b38f97eb7426": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_jkkd",
+      "payer_name": "Gbenga Chukwu"
+    },
+    "c5ba9347-a944-490c-b050-64cb109efaaf": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_tqu3",
+      "payer_name": "Femi Akinola"
+    },
+    "c6a53e3c-d51f-4e18-9305-5dc93fa38f38": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_uwx4",
+      "payer_name": "Hauwa Bello"
+    },
+    "c838c16a-b8c7-456d-8527-d25b57567879": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_jkkd",
+      "payer_name": "Ikenna Nwosu"
+    },
+    "c86c2f70-ca55-4cd7-b0fe-45665bb27057": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_6s85",
+      "payer_name": "Yusuf Bello"
+    },
+    "ca1a3c80-4b42-4cc1-b4f6-22c7d7aec568": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_2rh2",
+      "payer_name": "Damilola Umeh"
+    },
+    "cc8bb002-25b1-4398-99ae-4174d518c0a0": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_x9sx",
+      "payer_name": "Rukayat Oyelaran"
+    },
+    "cd500bca-7d1a-4a34-b31e-99a77b4e80ad": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_tqu3",
+      "payer_name": "Femi Akinola"
+    },
+    "cd77483d-81a6-4d74-9368-8355ade71366": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_acen",
+      "payer_name": "Damilola Eze"
+    },
+    "cdd29134-bd4e-441f-9461-e7d896d3a6a6": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_jkkd",
+      "payer_name": "Gbenga Chukwu"
+    },
+    "d050643c-c89a-467d-a3cb-e03d87d7d206": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_tqu3",
+      "payer_name": "Nneka Okafor"
+    },
+    "d2742171-bd26-4539-98cc-e17b3562639d": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_2rh2",
+      "payer_name": "Rukayat Abubakar"
+    },
+    "d2d951d8-bb57-4b60-9bdc-199989de465e": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "lookalike",
+      "merchant_ref": "m_sqyj",
+      "payer_name": "Gbenga Onyekachi"
+    },
+    "d3863817-dd6e-4a2b-9cd7-9221ecb50144": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_tqu3",
+      "payer_name": "Nneka Okafor"
+    },
+    "d3c0c4b1-a436-42f2-9a29-bf581e9ef843": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_uwx4",
+      "payer_name": "Adebayo Balogun"
+    },
+    "d5297ad4-0b07-49d1-9fe9-ef175b4cffc5": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_sqyj",
+      "payer_name": "Ibrahim Nnamdi"
+    },
+    "d5467f48-0329-4deb-9498-98896ad37cc1": {
+      "campaign_id": "camp_zenith_replay",
+      "is_fraud": true,
+      "label": "campaign",
+      "merchant_ref": "m_sqyj",
+      "payer_name": "Sadiq Umeh"
+    },
+    "d7e7a529-99e8-4109-a8bb-958676a9728d": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_pkvd",
+      "payer_name": "Chiamaka Ibekwe"
+    },
+    "d8ccb640-cb53-4d1c-a08b-8273aa9a6a33": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_77fz",
+      "payer_name": "Gbenga Adewale"
+    },
+    "d9746f74-2d74-48f6-b0fd-672effe79873": {
+      "campaign_id": "camp_gtb_sms",
+      "is_fraud": true,
+      "label": "campaign",
+      "merchant_ref": "m_6s85",
+      "payer_name": "Temitope Balogun"
+    },
+    "da149db6-a6ef-4e95-8d13-7045285b27eb": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_uwx4",
+      "payer_name": "Ebuka Obi"
+    },
+    "dac46ddb-180e-4cfa-aee5-359acfd6611a": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_x9sx",
+      "payer_name": "Ibrahim Balogun"
+    },
+    "dac63661-7e95-445e-88f0-c77fb85ad5b8": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_jkkd",
+      "payer_name": "Obinna Chukwu"
+    },
+    "dba6cf27-0e60-4cc7-b5e0-24ae2cbe4646": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_6s85",
+      "payer_name": "Yusuf Bello"
+    },
+    "dbcd28ff-5c20-4b3b-8baf-e0ff853caba8": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_2rh2",
+      "payer_name": "Rukayat Abubakar"
+    },
+    "dcbc676c-572c-4add-ad07-e0f8f42dff6b": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_x9sx",
+      "payer_name": "Bisola Eze"
+    },
+    "dce176ba-20c0-473c-aee1-29ba0b539964": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_acen",
+      "payer_name": "Damilola Eze"
+    },
+    "de036146-d7de-4ef5-b9fc-811352c3669d": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_sqyj",
+      "payer_name": "Yusuf Abubakar"
+    },
+    "de0af76c-f1be-45c1-b82d-9442ef5a6a91": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_2rh2",
+      "payer_name": "Damilola Umeh"
+    },
+    "de6b5afb-f497-4237-b37a-7eb442ee151a": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_acen",
+      "payer_name": "Toyin Akinola"
+    },
+    "e10aca6a-6bde-428f-b93c-a58ae01a21aa": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "lookalike",
+      "merchant_ref": "m_pkvd",
+      "payer_name": "Nneka Balogun"
+    },
+    "e18a02eb-c4c2-498f-a788-c143f7b03355": {
+      "campaign_id": "camp_gtb_sms",
+      "is_fraud": true,
+      "label": "campaign",
+      "merchant_ref": "m_77fz",
+      "payer_name": "Temitope Balogun"
+    },
+    "e1b5b9ef-beda-40eb-85fa-926a7d333171": {
+      "campaign_id": "camp_zenith_replay",
+      "is_fraud": true,
+      "label": "campaign",
+      "merchant_ref": "m_pkvd",
+      "payer_name": "Sadiq Umeh"
+    },
+    "e2a93e72-5bb7-470f-be4d-cf1db0e50259": {
+      "campaign_id": null,
+      "is_fraud": true,
+      "label": "lone_fake",
+      "merchant_ref": "m_77fz",
+      "payer_name": "Temitope Adewale"
+    },
+    "e2f1ecdf-a1d1-416a-aacd-ac277bfa6573": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_pkvd",
+      "payer_name": "Femi Eze"
+    },
+    "e4aea34e-8ed7-4097-955f-b6ac6437e910": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_2rh2",
+      "payer_name": "Rukayat Abubakar"
+    },
+    "e4fae23f-bf7b-4075-820a-ba9d3888c230": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_acen",
+      "payer_name": "Damilola Balogun"
+    },
+    "e6040621-718e-4c68-a014-c46080922334": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_2rh2",
+      "payer_name": "Damilola Umeh"
+    },
+    "e60b3954-6faf-4070-94e7-278260410942": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_x9sx",
+      "payer_name": "Hauwa Obi"
+    },
+    "e6a61fcc-c09d-41ce-9a0b-7f3d57aa7c28": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_jkkd",
+      "payer_name": "Musa Adeyemi"
+    },
+    "e8404821-c686-40f1-9b6c-ba0c0703a25f": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_x9sx",
+      "payer_name": "Hauwa Obi"
+    },
+    "e8732246-39db-4a32-a80e-93eeb86577ec": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_sqyj",
+      "payer_name": "Yusuf Abubakar"
+    },
+    "e98cf64d-867a-4e0e-aefb-0adcc5de4584": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_6s85",
+      "payer_name": "Uche Danjuma"
+    },
+    "e9c9abf0-4a27-42e8-97a3-30b4932b5569": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_pkvd",
+      "payer_name": "Chukwudi Okafor"
+    },
+    "ea887701-f623-45c6-8edd-e46b0deea7b3": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_sqyj",
+      "payer_name": "Emeka Oyelaran"
+    },
+    "eab7a194-04a0-4469-803a-f0057e81db47": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "lookalike",
+      "merchant_ref": "m_uwx4",
+      "payer_name": "Sadiq Abubakar"
+    },
+    "eb59e981-13d6-47e0-9178-270f7b2d360b": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_pkvd",
+      "payer_name": "Femi Eze"
+    },
+    "ebffb846-8c1e-4f5d-8acf-4d8b2ef7d761": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_sqyj",
+      "payer_name": "Ibrahim Nnamdi"
+    },
+    "ec1fa48e-e8a1-4470-aa7c-278314037d43": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_jkkd",
+      "payer_name": "Gbenga Chukwu"
+    },
+    "ef426dd9-a77d-4232-a027-79d86bc929af": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_uwx4",
+      "payer_name": "Chukwudi Abubakar"
+    },
+    "f0845ffb-5cc9-4b75-b00a-e2da15b7c0d6": {
+      "campaign_id": "camp_gtb_sms",
+      "is_fraud": true,
+      "label": "campaign",
+      "merchant_ref": "m_x9sx",
+      "payer_name": "Temitope Balogun"
+    },
+    "f13478fb-1ee1-4749-b4df-953a7b9ede0d": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "lookalike",
+      "merchant_ref": "m_77fz",
+      "payer_name": "Femi Ibekwe"
+    },
+    "f148b725-bceb-4e22-bef7-ea730f9a1eed": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_acen",
+      "payer_name": "Nneka Danjuma"
+    },
+    "f1a7f8c3-d957-446c-bca2-f708213258c2": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_sqyj",
+      "payer_name": "Sadiq Okonkwo"
+    },
+    "f2420f0b-5c25-4232-9788-159afbf318d7": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_uwx4",
+      "payer_name": "Nneka Danjuma"
+    },
+    "f2e2a936-20c6-4b3f-8b8d-9d72a303c3df": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_uwx4",
+      "payer_name": "Sadiq Obi"
+    },
+    "f36a8616-9a16-486b-8bd2-b344851f302d": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_acen",
+      "payer_name": "Damilola Eze"
+    },
+    "f60a1348-ed17-48db-877a-412c7853b015": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_sqyj",
+      "payer_name": "Ibrahim Nnamdi"
+    },
+    "f64d8dce-f675-4179-94ef-464044178c05": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_2rh2",
+      "payer_name": "Damilola Umeh"
+    },
+    "f69da93c-e6c9-4c5e-8bbd-41658df05a56": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_6s85",
+      "payer_name": "Gbenga Ogunleye"
+    },
+    "f713f7c4-08b2-4450-9e63-0b2761f829da": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_x9sx",
+      "payer_name": "Ngozi Akinola"
+    },
+    "f7782002-ca0c-4aaa-9151-addb0b297431": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_uwx4",
+      "payer_name": "Hauwa Bello"
+    },
+    "f7a5fb8f-705b-4e03-b706-b6c480a126a7": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_jkkd",
+      "payer_name": "Gbenga Chukwu"
+    },
+    "f8c873cd-4368-416e-ba90-1abfcdea2284": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_uwx4",
+      "payer_name": "Rukayat Onyekachi"
+    },
+    "f9b87685-69c1-4bcc-bb42-aaf7f757f277": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_sqyj",
+      "payer_name": "Ibrahim Nnamdi"
+    },
+    "f9dd5954-df92-403b-b78b-e27a9bd09242": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_sqyj",
+      "payer_name": "Ibrahim Nnamdi"
+    },
+    "fabfe385-c0f3-4fda-b149-5f28afa13787": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "lookalike",
+      "merchant_ref": "m_uwx4",
+      "payer_name": "Ifeoma Danjuma"
+    },
+    "fbba062e-1320-4a2a-abe3-8469322595de": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "lookalike",
+      "merchant_ref": "m_acen",
+      "payer_name": "Segun Umeh"
+    },
+    "fcde0d5b-41f7-4b84-8529-e803c5da997c": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_tqu3",
+      "payer_name": "Nneka Okafor"
+    },
+    "fdd3e1cc-ff7a-40db-a4ed-6dd717d70ea2": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_tqu3",
+      "payer_name": "Funmilayo Okonkwo"
+    },
+    "fe6e98ec-4284-4e59-8f17-f2fce57271e2": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_sqyj",
+      "payer_name": "Ibrahim Nnamdi"
+    },
+    "fe861931-cdf3-4b17-9949-91ace92b9520": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_sqyj",
+      "payer_name": "Chukwudi Akinola"
+    },
+    "ffd4f2ca-8ca7-4c2a-bce9-8cf8260ae433": {
+      "campaign_id": null,
+      "is_fraud": false,
+      "label": "genuine",
+      "merchant_ref": "m_77fz",
+      "payer_name": "Segun Garba"
+    }
+  },
+  "counts": {
+    "bank_credit_posted": 276,
+    "goods_released": 241,
+    "new_customer_contact": 62,
+    "owner_outcome_update": 102,
+    "payment_claim": 302,
+    "refund_request": 17
+  },
+  "demo_hmac_key": "shield-demo-network-key-v1-synthetic-data-only",
+  "note": "Ground truth for tests and the eval harness only. Shield agents never read this file.",
+  "people": [
+    {
+      "account": "2299301014",
+      "name": "Temitope Balogun",
+      "phone": "08021182156"
+    },
+    {
+      "account": "9093209548",
+      "name": "Hauwa Salami",
+      "phone": "08087404393"
+    },
+    {
+      "account": "7765176520",
+      "name": "Emeka Ogundipe",
+      "phone": "08168109694"
+    },
+    {
+      "account": "4710044497",
+      "name": "Toyin Ibekwe",
+      "phone": "08168109694"
+    },
+    {
+      "account": "8589964206",
+      "name": "Rukayat Obi",
+      "phone": "08168109694"
+    },
+    {
+      "account": "2416483980",
+      "name": "Ngozi Ogunleye",
+      "phone": "08168109694"
+    },
+    {
+      "account": "0084954866",
+      "name": "Toyin Ogunleye",
+      "phone": "08168109694"
+    },
+    {
+      "account": "4992026430",
+      "name": "Sadiq Umeh",
+      "phone": "08134110804"
+    },
+    {
+      "account": "0020740358",
+      "name": "Sadiq Abubakar",
+      "phone": "08060845715"
+    },
+    {
+      "account": "6505607466",
+      "name": "Amaka Ogundipe",
+      "phone": "09050477326"
+    },
+    {
+      "account": "5068424364",
+      "name": "Damilola Garba",
+      "phone": "07062952441"
+    },
+    {
+      "account": "1812418002",
+      "name": "Gbenga Onyekachi",
+      "phone": "08067026270"
+    },
+    {
+      "account": "4906579057",
+      "name": "Segun Umeh",
+      "phone": "07063996070"
+    },
+    {
+      "account": "1875174645",
+      "name": "Folake Ogundipe",
+      "phone": "08064434387"
+    },
+    {
+      "account": "4067173063",
+      "name": "Femi Bello",
+      "phone": "08109552712"
+    },
+    {
+      "account": "9030888199",
+      "name": "Adebayo Akinola",
+      "phone": "07060072170"
+    },
+    {
+      "account": "4422441610",
+      "name": "Ifeoma Danjuma",
+      "phone": "08036798349"
+    },
+    {
+      "account": "0940799765",
+      "name": "Kunle Ogundipe",
+      "phone": "08029513834"
+    },
+    {
+      "account": "3753677463",
+      "name": "Ifeoma Obi",
+      "phone": "08089910061"
+    },
+    {
+      "account": "6512254097",
+      "name": "Bisola Adewale",
+      "phone": "08165402071"
+    },
+    {
+      "account": "5272746985",
+      "name": "Sadiq Bello",
+      "phone": "07034042903"
+    },
+    {
+      "account": "0242705543",
+      "name": "Chinedu Okafor",
+      "phone": "08024348908"
+    },
+    {
+      "account": "3702523001",
+      "name": "Hauwa Onyekachi",
+      "phone": "07067226864"
+    },
+    {
+      "account": "8739121391",
+      "name": "Musa Nwosu",
+      "phone": "08033647861"
+    },
+    {
+      "account": "5084589676",
+      "name": "Femi Ibekwe",
+      "phone": "07036597689"
+    },
+    {
+      "account": "6521203821",
+      "name": "Nneka Balogun",
+      "phone": "08029091393"
+    },
+    {
+      "account": "0185655790",
+      "name": "Ebuka Bello",
+      "phone": "09018560846"
+    },
+    {
+      "account": "0438701837",
+      "name": "Zainab Balogun",
+      "phone": "08063283897"
+    },
+    {
+      "account": "6429588303",
+      "name": "Temitope Adewale",
+      "phone": "08064819044"
+    },
+    {
+      "account": "0891214272",
+      "name": "Musa Afolabi",
+      "phone": "08061676394"
+    },
+    {
+      "account": "7426177836",
+      "name": "Aisha Bello",
+      "phone": "08131906917"
+    },
+    {
+      "account": "5571908098",
+      "name": "Obinna Umeh",
+      "phone": "08032346900"
+    },
+    {
+      "account": "8815072355",
+      "name": "Rukayat Adeyemi",
+      "phone": "07031209010"
+    },
+    {
+      "account": "9512584135",
+      "name": "Segun Adewale",
+      "phone": "07066623126"
+    },
+    {
+      "account": "1495849492",
+      "name": "Toyin Afolabi",
+      "phone": "09011806828"
+    },
+    {
+      "account": "8516889418",
+      "name": "Sadiq Chukwu",
+      "phone": "07037729550"
+    },
+    {
+      "account": "2920244201",
+      "name": "Nneka Danjuma",
+      "phone": "07035570125"
+    },
+    {
+      "account": "2050078639",
+      "name": "Folake Balogun",
+      "phone": "08036607733"
+    },
+    {
+      "account": "0449248686",
+      "name": "Gbenga Adewale",
+      "phone": "08108548414"
+    },
+    {
+      "account": "8336024558",
+      "name": "Yusuf Abubakar",
+      "phone": "08100066322"
+    },
+    {
+      "account": "2751364823",
+      "name": "Chukwudi Okafor",
+      "phone": "08104271910"
+    },
+    {
+      "account": "3049868283",
+      "name": "Femi Akinola",
+      "phone": "08105891284"
+    },
+    {
+      "account": "6341038811",
+      "name": "Ibrahim Nnamdi",
+      "phone": "07064934539"
+    },
+    {
+      "account": "6707399375",
+      "name": "Hauwa Bello",
+      "phone": "08021707671"
+    },
+    {
+      "account": "5477743608",
+      "name": "Aisha Salami",
+      "phone": "08139019926"
+    },
+    {
+      "account": "5532730396",
+      "name": "Yusuf Bello",
+      "phone": "09019333775"
+    },
+    {
+      "account": "2343923631",
+      "name": "Sadiq Obi",
+      "phone": "08101238731"
+    },
+    {
+      "account": "3703550203",
+      "name": "Damilola Umeh",
+      "phone": "09018136168"
+    },
+    {
+      "account": "3429749656",
+      "name": "Rukayat Abubakar",
+      "phone": "08089629049"
+    },
+    {
+      "account": "2335159210",
+      "name": "Obinna Ibekwe",
+      "phone": "08130743069"
+    },
+    {
+      "account": "5578952803",
+      "name": "Damilola Eze",
+      "phone": "08021459319"
+    },
+    {
+      "account": "0216160989",
+      "name": "Rukayat Onyekachi",
+      "phone": "09052809767"
+    },
+    {
+      "account": "3253362314",
+      "name": "Ngozi Abubakar",
+      "phone": "08162774178"
+    },
+    {
+      "account": "7017923481",
+      "name": "Rukayat Oyelaran",
+      "phone": "08101676541"
+    },
+    {
+      "account": "4998213736",
+      "name": "Hauwa Nnamdi",
+      "phone": "09010655728"
+    },
+    {
+      "account": "9888707222",
+      "name": "Folake Garba",
+      "phone": "07068774121"
+    },
+    {
+      "account": "3237737283",
+      "name": "Sadiq Okonkwo",
+      "phone": "08026446723"
+    },
+    {
+      "account": "3830030793",
+      "name": "Ifeoma Eze",
+      "phone": "08163041263"
+    },
+    {
+      "account": "8695505097",
+      "name": "Rukayat Afolabi",
+      "phone": "08082260545"
+    },
+    {
+      "account": "6559122940",
+      "name": "Chiamaka Ibekwe",
+      "phone": "08025663482"
+    },
+    {
+      "account": "0856180343",
+      "name": "Musa Danjuma",
+      "phone": "07035287775"
+    },
+    {
+      "account": "1388678336",
+      "name": "Hauwa Obi",
+      "phone": "08103701652"
+    },
+    {
+      "account": "6778900110",
+      "name": "Ngozi Akinola",
+      "phone": "08034615626"
+    },
+    {
+      "account": "2486346112",
+      "name": "Adebayo Salami",
+      "phone": "09014651865"
+    },
+    {
+      "account": "5896470729",
+      "name": "Ikenna Nwosu",
+      "phone": "07031502690"
+    },
+    {
+      "account": "0774440887",
+      "name": "Zainab Ogunleye",
+      "phone": "08023371004"
+    },
+    {
+      "account": "3598064858",
+      "name": "Uche Ibekwe",
+      "phone": "07036789479"
+    },
+    {
+      "account": "8991283819",
+      "name": "Musa Abubakar",
+      "phone": "08101449705"
+    },
+    {
+      "account": "7920497826",
+      "name": "Nneka Okafor",
+      "phone": "07068118782"
+    },
+    {
+      "account": "5441472468",
+      "name": "Chiamaka Afolabi",
+      "phone": "08160842791"
+    },
+    {
+      "account": "1210115524",
+      "name": "Funmilayo Salami",
+      "phone": "08139429430"
+    },
+    {
+      "account": "0644751184",
+      "name": "Toyin Oyelaran",
+      "phone": "09059316614"
+    },
+    {
+      "account": "2148096269",
+      "name": "Segun Garba",
+      "phone": "09012362341"
+    },
+    {
+      "account": "8876858187",
+      "name": "Obinna Obi",
+      "phone": "08082108773"
+    },
+    {
+      "account": "2950647451",
+      "name": "Gbenga Chukwu",
+      "phone": "07032835165"
+    },
+    {
+      "account": "9178384053",
+      "name": "Chukwudi Akinola",
+      "phone": "08161344616"
+    },
+    {
+      "account": "7006981574",
+      "name": "Uche Danjuma",
+      "phone": "09015965959"
+    },
+    {
+      "account": "8608528841",
+      "name": "Emeka Oyelaran",
+      "phone": "08107706206"
+    },
+    {
+      "account": "9028948929",
+      "name": "Adebayo Balogun",
+      "phone": "08168713490"
+    },
+    {
+      "account": "1087641483",
+      "name": "Chukwudi Abubakar",
+      "phone": "08066207627"
+    },
+    {
+      "account": "4876148231",
+      "name": "Ibrahim Obi",
+      "phone": "08020307720"
+    },
+    {
+      "account": "1782231875",
+      "name": "Gbenga Danjuma",
+      "phone": "07035822464"
+    },
+    {
+      "account": "2525838139",
+      "name": "Gbenga Ogunleye",
+      "phone": "08029171673"
+    },
+    {
+      "account": "8294137040",
+      "name": "Amaka Akinola",
+      "phone": "08036847935"
+    },
+    {
+      "account": "4905349949",
+      "name": "Femi Eze",
+      "phone": "08063612886"
+    },
+    {
+      "account": "9054684595",
+      "name": "Ifeoma Adeyemi",
+      "phone": "08021201619"
+    },
+    {
+      "account": "2343015690",
+      "name": "Kunle Adeyemi",
+      "phone": "09014537242"
+    },
+    {
+      "account": "7486890162",
+      "name": "Maryam Chukwu",
+      "phone": "08105098786"
+    },
+    {
+      "account": "1876867705",
+      "name": "Toyin Ogundipe",
+      "phone": "08064434100"
+    },
+    {
+      "account": "1861389424",
+      "name": "Damilola Ibekwe",
+      "phone": "07032553577"
+    },
+    {
+      "account": "5476189279",
+      "name": "Chinedu Ogunleye",
+      "phone": "08100414508"
+    },
+    {
+      "account": "6989899669",
+      "name": "Ebuka Obi",
+      "phone": "08030435783"
+    },
+    {
+      "account": "9533861057",
+      "name": "Kunle Lawal",
+      "phone": "07060897202"
+    },
+    {
+      "account": "7756676641",
+      "name": "Halima Garba",
+      "phone": "09055978033"
+    },
+    {
+      "account": "6506330016",
+      "name": "Adebayo Afolabi",
+      "phone": "07065213663"
+    },
+    {
+      "account": "4310908564",
+      "name": "Ebuka Lawal",
+      "phone": "08029947299"
+    },
+    {
+      "account": "3870934456",
+      "name": "Segun Balogun",
+      "phone": "08061602543"
+    },
+    {
+      "account": "4173897936",
+      "name": "Obinna Chukwu",
+      "phone": "07062907199"
+    },
+    {
+      "account": "8101970288",
+      "name": "Ibrahim Afolabi",
+      "phone": "07069466436"
+    },
+    {
+      "account": "5608640141",
+      "name": "Funmilayo Eze",
+      "phone": "08062729093"
+    },
+    {
+      "account": "9205253904",
+      "name": "Yusuf Ibekwe",
+      "phone": "08080691268"
+    },
+    {
+      "account": "3447973319",
+      "name": "Toyin Akinola",
+      "phone": "08062557241"
+    },
+    {
+      "account": "8575697204",
+      "name": "Ngozi Ogundipe",
+      "phone": "08100031400"
+    },
+    {
+      "account": "9809551013",
+      "name": "Sadiq Onyekachi",
+      "phone": "08024003104"
+    },
+    {
+      "account": "6721585069",
+      "name": "Ibrahim Chukwu",
+      "phone": "07035821572"
+    },
+    {
+      "account": "0790552685",
+      "name": "Zainab Obi",
+      "phone": "09011230507"
+    },
+    {
+      "account": "5384800494",
+      "name": "Bisola Eze",
+      "phone": "08061094175"
+    },
+    {
+      "account": "1137779467",
+      "name": "Bisola Nwosu",
+      "phone": "07035360117"
+    },
+    {
+      "account": "7792203346",
+      "name": "Ibrahim Okafor",
+      "phone": "08130292602"
+    },
+    {
+      "account": "3409429567",
+      "name": "Gbenga Ogundipe",
+      "phone": "08138923265"
+    },
+    {
+      "account": "1614216604",
+      "name": "Kunle Ibekwe",
+      "phone": "08027151015"
+    },
+    {
+      "account": "2591319473",
+      "name": "Sadiq Danjuma",
+      "phone": "08084615382"
+    },
+    {
+      "account": "7738441088",
+      "name": "Bisola Nnamdi",
+      "phone": "08034496198"
+    },
+    {
+      "account": "5253379828",
+      "name": "Ifeoma Ibekwe",
+      "phone": "08131326195"
+    },
+    {
+      "account": "4629380104",
+      "name": "Funmilayo Okonkwo",
+      "phone": "09017298298"
+    },
+    {
+      "account": "5063780084",
+      "name": "Funmilayo Obi",
+      "phone": "08061131962"
+    },
+    {
+      "account": "1519280939",
+      "name": "Femi Nnamdi",
+      "phone": "09019528766"
+    },
+    {
+      "account": "6241386376",
+      "name": "Tunde Garba",
+      "phone": "08139542139"
+    },
+    {
+      "account": "4257163499",
+      "name": "Chukwudi Ibekwe",
+      "phone": "09059141091"
+    },
+    {
+      "account": "6322353577",
+      "name": "Uche Chukwu",
+      "phone": "08131016949"
+    },
+    {
+      "account": "1459242156",
+      "name": "Ngozi Nnamdi",
+      "phone": "07065447146"
+    },
+    {
+      "account": "9551069934",
+      "name": "Yusuf Adewale",
+      "phone": "08169797727"
+    },
+    {
+      "account": "0672873004",
+      "name": "Temitope Nwosu",
+      "phone": "08036471023"
+    },
+    {
+      "account": "2047915111",
+      "name": "Chinedu Salami",
+      "phone": "08082246729"
+    },
+    {
+      "account": "0561875088",
+      "name": "Sadiq Garba",
+      "phone": "09050095115"
+    },
+    {
+      "account": "0013811017",
+      "name": "Funmilayo Afolabi",
+      "phone": "07067076233"
+    },
+    {
+      "account": "6842832467",
+      "name": "Yusuf Umeh",
+      "phone": "08139497601"
+    },
+    {
+      "account": "5124117320",
+      "name": "Kunle Eze",
+      "phone": "09056718077"
+    },
+    {
+      "account": "4059998667",
+      "name": "Damilola Afolabi",
+      "phone": "09052239314"
+    },
+    {
+      "account": "4020696048",
+      "name": "Damilola Akinola",
+      "phone": "08030070682"
+    },
+    {
+      "account": "2661173916",
+      "name": "Adebayo Onyekachi",
+      "phone": "08064079527"
+    },
+    {
+      "account": "6967203522",
+      "name": "Segun Onyekachi",
+      "phone": "07062559190"
+    },
+    {
+      "account": "0739129264",
+      "name": "Ebuka Abubakar",
+      "phone": "08039186648"
+    },
+    {
+      "account": "0016729301",
+      "name": "Adebayo Garba",
+      "phone": "08062184477"
+    },
+    {
+      "account": "0495118531",
+      "name": "Ibrahim Balogun",
+      "phone": "08086643848"
+    },
+    {
+      "account": "8338152223",
+      "name": "Amaka Adeyemi",
+      "phone": "08163074067"
+    },
+    {
+      "account": "0886011540",
+      "name": "Damilola Obi",
+      "phone": "08069506060"
+    },
+    {
+      "account": "9177138766",
+      "name": "Toyin Lawal",
+      "phone": "09017197726"
+    },
+    {
+      "account": "8211276031",
+      "name": "Damilola Balogun",
+      "phone": "07034343603"
+    },
+    {
+      "account": "3356928820",
+      "name": "Temitope Eze",
+      "phone": "09059068295"
+    },
+    {
+      "account": "2054955728",
+      "name": "Zainab Adewale",
+      "phone": "08087080824"
+    },
+    {
+      "account": "3129810343",
+      "name": "Amaka Onyekachi",
+      "phone": "08138091774"
+    },
+    {
+      "account": "2287194041",
+      "name": "Damilola Nnamdi",
+      "phone": "09054338494"
+    },
+    {
+      "account": "8755314997",
+      "name": "Halima Adeyemi",
+      "phone": "08064780271"
+    },
+    {
+      "account": "3180482925",
+      "name": "Chukwudi Ogundipe",
+      "phone": "08084127711"
+    },
+    {
+      "account": "1434684249",
+      "name": "Obinna Balogun",
+      "phone": "08162817564"
+    },
+    {
+      "account": "8642084336",
+      "name": "Musa Adeyemi",
+      "phone": "08101683549"
+    },
+    {
+      "account": "9129755986",
+      "name": "Nneka Eze",
+      "phone": "09012446522"
+    },
+    {
+      "account": "7029011146",
+      "name": "Obinna Ogundipe",
+      "phone": "07065966343"
+    },
+    {
+      "account": "0477222411",
+      "name": "Hauwa Okonkwo",
+      "phone": "09055613338"
+    },
+    {
+      "account": "3092903845",
+      "name": "Uche Onyekachi",
+      "phone": "07033584131"
+    },
+    {
+      "account": "7408148388",
+      "name": "Tunde Onyekachi",
+      "phone": "08061754207"
+    },
+    {
+      "account": "6550033777",
+      "name": "Adebayo Abubakar",
+      "phone": "08033036036"
+    },
+    {
+      "account": "2802431222",
+      "name": "Nneka Adewale",
+      "phone": "08081879372"
+    },
+    {
+      "account": "1845427495",
+      "name": "Chiamaka Bello",
+      "phone": "08032167031"
+    },
+    {
+      "account": "6417496062",
+      "name": "Nneka Onyekachi",
+      "phone": "07069840753"
+    },
+    {
+      "account": "7633504627",
+      "name": "Ebuka Nwosu",
+      "phone": "09058122224"
+    },
+    {
+      "account": "1997790108",
+      "name": "Ngozi Balogun",
+      "phone": "07062795196"
+    },
+    {
+      "account": "1384355419",
+      "name": "Ikenna Salami",
+      "phone": "09051565253"
+    },
+    {
+      "account": "2767940200",
+      "name": "Tunde Ogundipe",
+      "phone": "08067667503"
+    },
+    {
+      "account": "9417913835",
+      "name": "Ngozi Obi",
+      "phone": "08021237779"
+    },
+    {
+      "account": "6302512413",
+      "name": "Ibrahim Adeyemi",
+      "phone": "09013682757"
+    },
+    {
+      "account": "2659272107",
+      "name": "Nneka Abubakar",
+      "phone": "08135802448"
+    },
+    {
+      "account": "9231437062",
+      "name": "Hauwa Ogundipe",
+      "phone": "08108108045"
+    },
+    {
+      "account": "2098288904",
+      "name": "Ebuka Nnamdi",
+      "phone": "08030272250"
+    },
+    {
+      "account": "0064009772",
+      "name": "Ibrahim Ogundipe",
+      "phone": "07038300078"
+    },
+    {
+      "account": "9442484928",
+      "name": "Aisha Chukwu",
+      "phone": "07033601199"
+    },
+    {
+      "account": "9542568084",
+      "name": "Obinna Okonkwo",
+      "phone": "08022492658"
+    },
+    {
+      "account": "2139476038",
+      "name": "Yusuf Danjuma",
+      "phone": "09053426063"
+    },
+    {
+      "account": "0531593008",
+      "name": "Femi Danjuma",
+      "phone": "08106518574"
+    },
+    {
+      "account": "5544716627",
+      "name": "Segun Chukwu",
+      "phone": "08105937549"
+    },
+    {
+      "account": "4407885091",
+      "name": "Kunle Bello",
+      "phone": "09018889966"
+    },
+    {
+      "account": "7448231402",
+      "name": "Bisola Okonkwo",
+      "phone": "08101228965"
+    },
+    {
+      "account": "9463524852",
+      "name": "Damilola Nwosu",
+      "phone": "08021488387"
+    },
+    {
+      "account": "8450601432",
+      "name": "Chinedu Onyekachi",
+      "phone": "09053907361"
+    },
+    {
+      "account": "4353743593",
+      "name": "Ikenna Lawal",
+      "phone": "08166867686"
+    },
+    {
+      "account": "6507031310",
+      "name": "Funmilayo Ibekwe",
+      "phone": "09055435873"
+    },
+    {
+      "account": "7463284407",
+      "name": "Uche Balogun",
+      "phone": "08065506677"
+    },
+    {
+      "account": "9954209461",
+      "name": "Maryam Adeyemi",
+      "phone": "08136755978"
+    },
+    {
+      "account": "5006283944",
+      "name": "Hauwa Ibekwe",
+      "phone": "08080797229"
+    },
+    {
+      "account": "4189250430",
+      "name": "Gbenga Nnamdi",
+      "phone": "07066348677"
+    },
+    {
+      "account": "0057558913",
+      "name": "Chukwudi Nnamdi",
+      "phone": "08136703957"
+    },
+    {
+      "account": "1762596291",
+      "name": "Ikenna Akinola",
+      "phone": "08107291883"
+    },
+    {
+      "account": "6095613996",
+      "name": "Temitope Okonkwo",
+      "phone": "08165754695"
+    },
+    {
+      "account": "2947062863",
+      "name": "Gbenga Salami",
+      "phone": "08036219259"
+    },
+    {
+      "account": "8407140729",
+      "name": "Maryam Garba",
+      "phone": "08168047698"
+    },
+    {
+      "account": "6941116319",
+      "name": "Ngozi Adewale",
+      "phone": "07063586791"
+    },
+    {
+      "account": "8195894748",
+      "name": "Rukayat Nwosu",
+      "phone": "09019066122"
+    },
+    {
+      "account": "1412980171",
+      "name": "Chinedu Bello",
+      "phone": "08066578375"
+    },
+    {
+      "account": "8111140858",
+      "name": "Musa Lawal",
+      "phone": "08039822470"
+    },
+    {
+      "account": "8504511034",
+      "name": "Chiamaka Oyelaran",
+      "phone": "07036098125"
+    },
+    {
+      "account": "7396397099",
+      "name": "Segun Lawal",
+      "phone": "09010499849"
+    },
+    {
+      "account": "1002077095",
+      "name": "Uche Afolabi",
+      "phone": "07062585071"
+    },
+    {
+      "account": "7573620157",
+      "name": "Uche Okonkwo",
+      "phone": "09018120037"
+    }
+  ],
+  "seed": 20261212,
+  "shops": [
+    {
+      "category": "spa",
+      "merchant_ref": "m_jkkd",
+      "name": "Glow Haven Spa"
+    },
+    {
+      "category": "printing",
+      "merchant_ref": "m_77fz",
+      "name": "Prime Print Hub"
+    },
+    {
+      "category": "boutique",
+      "merchant_ref": "m_x9sx",
+      "name": "Kemi Threads Boutique"
+    },
+    {
+      "category": "phone_shop",
+      "merchant_ref": "m_uwx4",
+      "name": "Fonezone Gadgets"
+    },
+    {
+      "category": "food_vendor",
+      "merchant_ref": "m_acen",
+      "name": "Mama Tee Kitchen"
+    },
+    {
+      "category": "pharmacy",
+      "merchant_ref": "m_2rh2",
+      "name": "CarePlus Pharmacy"
+    },
+    {
+      "category": "salon",
+      "merchant_ref": "m_6s85",
+      "name": "Crown and Curls Salon"
+    },
+    {
+      "category": "electronics",
+      "merchant_ref": "m_pkvd",
+      "name": "Volt Electronics"
+    },
+    {
+      "category": "bakery",
+      "merchant_ref": "m_tqu3",
+      "name": "Golden Crust Bakery"
+    },
+    {
+      "category": "laundry",
+      "merchant_ref": "m_sqyj",
+      "name": "FreshFold Laundry"
+    }
+  ],
+  "window": {
+    "days": 14,
+    "start": "2026-12-01T00:00:00+01:00"
+  }
+}
